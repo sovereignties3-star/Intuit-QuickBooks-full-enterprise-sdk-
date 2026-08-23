@@ -1,0 +1,6 @@
+{
+  "name": "QuickBooks OAuth 2.0 Scaffold & Sandbox Runner",
+  "description": "Interactive OAuth 2.0 authorization code flow scaffold, token manager, and sandbox API tester for QuickBooks Online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
